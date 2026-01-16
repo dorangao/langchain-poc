@@ -5,6 +5,7 @@ This repo contains two proof-of-concept implementations based on the provided gu
 - `poc1_basic_chain`: a minimal LangChain chain using a prompt template and an OpenAI chat model.
 - `poc2_test_automation`: an AI testing automation agent that calls a WebDriverIO-backed browser server.
 - `poc3_mcp_wdio`: a LangChain agent that uses the WebDriverIO MCP server for browser tools.
+- `poc4_langchain_js_wdio`: a LangChain JS/TS agent that calls WebDriverIO in-process.
 
 ## Quick start
 

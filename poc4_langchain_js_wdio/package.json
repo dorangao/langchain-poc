@@ -1,0 +1,20 @@
+{
+  "name": "poc4-langchain-js-wdio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/run.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/openai": "^0.2.0",
+    "langchain": "^0.3.0",
+    "webdriverio": "^9.23.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.0",
+    "typescript": "^5.6.3"
+  }
+}
