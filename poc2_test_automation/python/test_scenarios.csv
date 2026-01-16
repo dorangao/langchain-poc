@@ -1,0 +1,3 @@
+TestID,Scenario
+TEST-001,"Open the browser. Navigate to https://example.com. Verify the text 'Example Domain' is present on the page."
+TEST-002,"Open the browser. Navigate to https://example.com. Click the link 'Learn more'. Verify the text 'IANA' is present on the page."
